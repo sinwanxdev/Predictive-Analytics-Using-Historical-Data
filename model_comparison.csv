@@ -1,0 +1,4 @@
+,MAE,RMSE,MAPE,CV MAPE (3 folds)
+Seasonal Naive (baseline),71153.66,81665.33,7.23,6.27
+Linear Trend + Seasonality,73148.51,88502.92,7.62,6.11
+Gradient Boosting (lags),135749.64,161078.72,13.6,10.57

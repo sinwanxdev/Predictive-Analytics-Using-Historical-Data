@@ -1,0 +1,4 @@
+Raw rows: 98
+Duplicate months removed: 2
+Missing values found: 4
+Outliers flagged (>2x local median): 2 -> ['2020-04', '2024-09']
